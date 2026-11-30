@@ -1,0 +1,306 @@
+{
+ "estadistica": {
+  "score": {
+   "n": 80,
+   "media": 72.475,
+   "mediana": 73.0,
+   "varianza": 72.10063291139241,
+   "desviacion": 8.491209154849056,
+   "min": 55.0,
+   "max": 92.0
+  },
+  "km_mes": {
+   "n": 80,
+   "media": 1811.5875,
+   "mediana": 1855.5,
+   "varianza": 121437.43528481011,
+   "desviacion": 348.4787443802134,
+   "min": 922.0,
+   "max": 2764.0
+  },
+  "frenados_bruscos": {
+   "n": 80,
+   "media": 11.025,
+   "mediana": 10.0,
+   "varianza": 21.23987341772152,
+   "desviacion": 4.608673715693216,
+   "min": 1.0,
+   "max": 22.0
+  },
+  "excesos_velocidad": {
+   "n": 80,
+   "media": 4.2,
+   "mediana": 4.0,
+   "varianza": 6.162025316455696,
+   "desviacion": 2.482342707293998,
+   "min": 0.0,
+   "max": 12.0
+  },
+  "alertas_somnolencia": {
+   "n": 80,
+   "media": 1.175,
+   "mediana": 1.0,
+   "varianza": 1.6651898734177217,
+   "desviacion": 1.2904223624138422,
+   "min": 0.0,
+   "max": 5.0
+  },
+  "alertas_distraccion": {
+   "n": 80,
+   "media": 3.825,
+   "mediana": 3.0,
+   "varianza": 5.665189873417722,
+   "desviacion": 2.3801659340091654,
+   "min": 0.0,
+   "max": 10.0
+  }
+ },
+ "probabilidades": {
+  "P(riesgo alto)": 0.275,
+  "P(somnolencia>=1)": 0.5875,
+  "P(riesgo alto | somnolencia>=1)": 0.3191489361702128
+ },
+ "numpy": {
+  "variables": [
+   "km_mes",
+   "frenados",
+   "excesos",
+   "somnolencia",
+   "distraccion",
+   "score"
+  ],
+  "correlacion": [
+   [
+    1.0,
+    0.4078,
+    0.2675,
+    0.4105,
+    0.1504,
+    -0.4458
+   ],
+   [
+    0.4078,
+    1.0,
+    0.0991,
+    0.127,
+    0.0373,
+    -0.6977
+   ],
+   [
+    0.2675,
+    0.0991,
+    1.0,
+    0.1984,
+    -0.1204,
+    -0.5469
+   ],
+   [
+    0.4105,
+    0.127,
+    0.1984,
+    1.0,
+    0.0142,
+    -0.3774
+   ],
+   [
+    0.1504,
+    0.0373,
+    -0.1204,
+    0.0142,
+    1.0,
+    -0.3121
+   ],
+   [
+    -0.4458,
+    -0.6977,
+    -0.5469,
+    -0.3774,
+    -0.3121,
+    1.0
+   ]
+  ],
+  "autovalores": [
+   2.5258,
+   1.1244,
+   0.9143,
+   0.8288,
+   0.5468,
+   0.0598
+  ],
+  "varianza_explicada_pc1": 0.4209704123140842,
+  "vector_a": [
+   3.0,
+   4.0,
+   12.0
+  ],
+  "vector_b": [
+   1.0,
+   2.0,
+   2.0
+  ],
+  "producto_punto": 35.0,
+  "norma_a": 13.0,
+  "angulo_grados": 26.176952171666542,
+  "det_cov_2x2": 0.8337261072123499,
+  "descenso_gradiente_w": 2.999995402513377
+ },
+ "regresion": {
+  "x": "n_mes",
+  "y": "alertas_totales",
+  "b0": 119.56060606060605,
+  "b1": -4.1888111888111865,
+  "r2": 0.9283786021575858,
+  "rmse": 4.016308053515116,
+  "sklearn_b0": 119.56060606060605,
+  "sklearn_b1": -4.188811188811188,
+  "prediccion_mes_13": 65.10606060606062,
+  "prediccion_mes_14": 60.91724941724944,
+  "serie": {
+   "mes": [
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10"
+   ],
+   "n_mes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "alertas_totales": [
+    123,
+    111,
+    102,
+    101,
+    97,
+    91,
+    95,
+    85,
+    76,
+    82,
+    72,
+    73
+   ],
+   "inspecciones": [
+    20,
+    22,
+    29,
+    27,
+    29,
+    27,
+    31,
+    35,
+    34,
+    40,
+    37,
+    41
+   ]
+  }
+ },
+ "regresion_score_frenados": {
+  "b0": 86.64727792842459,
+  "b1": -1.2854673857981482,
+  "r": -0.6976980127648386
+ },
+ "segmentacion": {
+  "k": 3,
+  "variables": [
+   "km_mes",
+   "frenados_bruscos",
+   "excesos_velocidad",
+   "alertas_somnolencia",
+   "alertas_distraccion"
+  ],
+  "inercias": [
+   399.9999999999999,
+   303.6457708895997,
+   257.39035210951926,
+   221.05669816796967,
+   199.1267806143303,
+   182.4928263144205,
+   167.6262257309249
+  ],
+  "segmentos": {
+   "Atención": {
+    "n": 16,
+    "score_medio": 73.25,
+    "km_medio": 1825.75,
+    "frenados_medio": 9.375,
+    "somnolencia_media": 0.75
+   },
+   "Críticos": {
+    "n": 26,
+    "score_medio": 65.0,
+    "km_medio": 2122.730769230769,
+    "frenados_medio": 13.923076923076923,
+    "somnolencia_media": 2.1538461538461537
+   },
+   "Seguros": {
+    "n": 38,
+    "score_medio": 77.26315789473684,
+    "km_medio": 1592.7368421052631,
+    "frenados_medio": 9.736842105263158,
+    "somnolencia_media": 0.6842105263157895
+   }
+  }
+ },
+ "red_neuronal": {
+  "framework": "TensorFlow 2.21.0 / Keras",
+  "arquitectura": "6 → 12 (ReLU) → 6 (ReLU) → 1 (sigmoide)",
+  "entradas": [
+   "km_mes",
+   "frenados_bruscos",
+   "excesos_velocidad",
+   "alertas_somnolencia",
+   "alertas_distraccion",
+   "horas_conduccion"
+  ],
+  "epocas": 120,
+  "accuracy_test": 0.8500000238418579,
+  "loss_test": 0.48142942786216736,
+  "accuracy_train": 1.0,
+  "parametros": 169
+ },
+ "opencv": {
+  "version": "4.13.0",
+  "imagen": "escena sintética 640x360",
+  "pixeles_borde": 944,
+  "porcentaje_borde": 0.40972222222222227,
+  "objetos_rojos": 1,
+  "cajas": [
+   [
+    270,
+    190,
+    101,
+    61
+   ]
+  ],
+  "lineas_hough": 4,
+  "pipeline": [
+   "cvtColor→GRAY",
+   "GaussianBlur",
+   "Canny",
+   "cvtColor→HSV",
+   "inRange",
+   "findContours",
+   "HoughLinesP"
+  ]
+ }
+}
