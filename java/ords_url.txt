@@ -1,0 +1,2 @@
+# URL base de tu ORDS de Oracle APEX (una sola linea, sin barra final)
+https://oracleapex.com/ords/vigiastudio_12
